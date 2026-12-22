@@ -1,0 +1,7 @@
+Package: com.shweta85069.mega
+Version: 1.0.0
+Section: webos/apps
+Priority: optional
+Architecture: all
+Maintainer: Unofficial community wrapper
+Description: Lightweight webOS TV launcher for the official MEGA website.

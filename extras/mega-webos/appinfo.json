@@ -1,0 +1,11 @@
+{
+  "id": "com.shweta85069.mega",
+  "version": "1.0.0",
+  "vendor": "Unofficial community wrapper",
+  "type": "web",
+  "main": "index.html",
+  "title": "MEGA Cloud",
+  "icon": "icon.png",
+  "resolution": "1920x1080",
+  "requiredPermissions": []
+}
